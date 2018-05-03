@@ -1,4 +1,4 @@
-![Klamp't image](../tree/master/Documentation/images/klampt-image.jpg)
+![Klamp't image](../blob/master/Documentation/images/klampt-image.jpg)
 
 
 
@@ -49,33 +49,33 @@ More information can be found on the Klamp't website (http://klampt.org)
 ## Installation
 
 An installation tutorial is available for
-- [Linux](../tree/master/Documentation/Tutorials/Install-Linux.md)
-- [Windows](../tree/master/Documentation/Tutorials/Install-Windows.md)
-- [Mac OSX](../tree/master/Documentation/Tutorials/Install-Mac.md).
+- [Linux](../blob/master/Documentation/Tutorials/Install-Linux.md)
+- [Windows](../blob/master/Documentation/Tutorials/Install-Windows.md)
+- [Mac OSX](../blob/master/Documentation/Tutorials/Install-Mac.md).
 
-You can also use Docker [as described here](../tree/master/Documentation/Install-Docker.md).
+You can also use Docker [as described here](../blob/master/Documentation/Install-Docker.md).
 
 
 ## Documentation
 
 A more detailed manual of the library's components is available here:
-- [Installation](../tree/master/Documentation/Manual-Installation.md)
-- [Organization](../tree/master/Documentation/Manual-Organization.md)
-- [Running apps](../tree/master/Documentation/Manual-Apps.md)
-- [Math](../tree/master/Documentation/Manual-Math.md) 
-- [Kinematic modeling](../tree/master/Documentation/Manual-Modeling.md)
-- [Inverse kinematics](../tree/master/Documentation/Manual-IK.md)
-- [Geometry and appearance](../tree/master/Documentation/Manual-Geometry.md)
-- [Paths and trajectories](../tree/master/Documentation/Manual-Paths.md)
-- [Motion planning](../tree/master/Documentation/Manual-Planning.md)
-- [Simulation](../tree/master/Documentation/Manual-Simulation.md)
-- [Dynamics and contact mechanics](../tree/master/Documentation/Manual-Dynamics.md)
-- [Visualization](../tree/master/Documentation/Manual-Visualization.md)
-- [Control and sensing](../tree/master/Documentation/Manual-Control.md)
-- [System integration](../tree/master/Documentation/Manual-Systems.md)
-- [I/O](../tree/master/Documentation/Manual-IO.md)
-- [File types](../tree/master/Documentation/Manual-FileTypes.md)
-- [Resource management](../tree/master/Documentation/Manual-Resources.md) (incomplete)
+- [Installation](../blob/master/Documentation/Manual-Installation.md)
+- [Organization](../blob/master/Documentation/Manual-Organization.md)
+- [Running apps](../blob/master/Documentation/Manual-Apps.md)
+- [Math](../blob/master/Documentation/Manual-Math.md) 
+- [Kinematic modeling](../blob/master/Documentation/Manual-Modeling.md)
+- [Inverse kinematics](../blob/master/Documentation/Manual-IK.md)
+- [Geometry and appearance](../blob/master/Documentation/Manual-Geometry.md)
+- [Paths and trajectories](../blob/master/Documentation/Manual-Paths.md)
+- [Motion planning](../blob/master/Documentation/Manual-Planning.md)
+- [Simulation](../blob/master/Documentation/Manual-Simulation.md)
+- [Dynamics and contact mechanics](../blob/master/Documentation/Manual-Dynamics.md)
+- [Visualization](../blob/master/Documentation/Manual-Visualization.md)
+- [Control and sensing](../blob/master/Documentation/Manual-Control.md)
+- [System integration](../blob/master/Documentation/Manual-Systems.md)
+- [I/O](../blob/master/Documentation/Manual-IO.md)
+- [File types](../blob/master/Documentation/Manual-FileTypes.md)
+- [Resource management](../blob/master/Documentation/Manual-Resources.md) (incomplete)
 
 API documentation is available here
 - [Klamp't API](http://klampt.org/klampt_docs)
@@ -83,16 +83,16 @@ API documentation is available here
 - [KrisLibrary API](http://klampt.org/krislibrary_docs)
 
 Other documentation includes:
-- [FAQ](../tree/master/Documentation/FAQ.md)
-- [Programming notes](../tree/master/Documentation/Programming-Notes.md)
-- [Notes about reading Python documentation](../tree/master/Documentation/Reading-Python-Docs.md), which can be a little confusing for some classes due to the Python binding generator (SWIG).
+- [FAQ](../blob/master/Documentation/FAQ.md)
+- [Programming notes](../blob/master/Documentation/Programming-Notes.md)
+- [Notes about reading Python documentation](../blob/master/Documentation/Reading-Python-Docs.md), which can be a little confusing for some classes due to the Python binding generator (SWIG).
 
 
 ## Tutorials 
 
-Tutorials are available in the [Tutorials folder](../tree/master/Documentation/Tutorials), with a more complete list on the [Klamp't website](http://klampt.org#tutorials).  (Stay tuned... we are in the process of updating the HTML tutorials to Markdown so they can be browsed more easily on Github.)
+Tutorials are available in the [Tutorials folder](../blob/master/Documentation/Tutorials), with a more complete list on the [Klamp't website](http://klampt.org#tutorials).  (Stay tuned... we are in the process of updating the HTML tutorials to Markdown so they can be browsed more easily on Github.)
 
-- Install Klampt ([Linux](../tree/master/Documentation/Tutorials/Install-Linux.md), [Windows](../tree/master/Documentation/Tutorials/Install-Windows.md), [Mac](../tree/master/Documentation/Tutorials/Install-Mac.md))
+- Install Klampt ([Linux](../blob/master/Documentation/Tutorials/Install-Linux.md), [Windows](../blob/master/Documentation/Tutorials/Install-Windows.md), [Mac](../blob/master/Documentation/Tutorials/Install-Mac.md))
 - Edit a world file
 - Dynamically create a world using code (Python)
 - Generate a path/trajectory from keyframes (Apps, Python)
