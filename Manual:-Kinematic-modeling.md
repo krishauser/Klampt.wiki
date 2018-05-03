@@ -1,5 +1,3 @@
-# Klamp't Manual: Kinematic modeling
-
 Every physical object in Klamp't, whether real or imaginary, belongs to a World Model.  Specifically, a **[World Model](#world-models)** contains some number of entities, which can be of the types robot, robot link, rigid object, or terrain, as follows:
 - **[Robots](#robot-models)** are articulated and possibly actuated objects containing multiple robot links
 - **[Robot links](#robot-link-models)** are individual links of a robot
