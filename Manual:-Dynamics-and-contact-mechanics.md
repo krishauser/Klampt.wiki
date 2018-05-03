@@ -1,5 +1,3 @@
-# Klamp't Manual: Dynamics and contact mechanics
-
 ## Robot Dynamic Parameters
 
 Each body contains inertial properties, which are collectively set referred to as a `Mass` object.
