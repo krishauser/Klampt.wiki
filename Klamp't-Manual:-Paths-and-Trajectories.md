@@ -1,5 +1,3 @@
-# Klamp't Manual: Paths and Trajectories
-
 Klamp't distinguishes between _paths_ and _trajectories_: paths are geometric, time-free curves, while trajectories are paths with an explicit time parameterization. Mathematically, paths are expressed as a continuous curve
 
 <center> <em> y(s):[0,1] -&gt; C </em> </center>
