@@ -1,5 +1,3 @@
-# Klamp't Manual: Running Klamp't apps
-
 `RobotTest` helps inspect/debug robot files and is run from the command line as follows:
 
 ```sh
