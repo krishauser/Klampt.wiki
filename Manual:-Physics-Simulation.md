@@ -1,5 +1,3 @@
-# Klamp't Manual: Simulation
-
 Simulation functionality in Klamp't is built on top of the Open Dynamics Engine (ODE) rigid body simulation package, but adds emulators for robot sensors and actuators, and features a robust contact handling mechanism. When designing new robots and scenarios, it is important to understand a few details about how Klamp't works in order to achieve realistic simulations.
 
 ## Boundary-layer contact detection.
