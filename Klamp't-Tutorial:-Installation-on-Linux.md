@@ -1,5 +1,3 @@
-# Klamp't Tutorial: Installation on Linux
-
 In this tutorial we learn how to install Klamp't, step by step.
 
 Difficulty: easy
