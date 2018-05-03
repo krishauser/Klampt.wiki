@@ -1,5 +1,3 @@
-# Klamp't Manual: File types
-
 Most of the object types in Klamp't can be saved and loaded from disk in a manner that is compatible with the RobotPose app, the I/O mechanisms, and resource managment mechanisms.  The following custom file types are used in Klamp't:
 
 - World files (.xml)
