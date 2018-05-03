@@ -1,6 +1,5 @@
 # Tutorials
-1. Tutorial 1
-2. Tutorial 2
+1. Install Klampt ([Linux](../Documentation/Tutorials/Install-Linux.md), [Windows](../Documentation/Tutorials/Install-Windows.md), [Mac](../Documentation/Tutorials/Install-Mac.md))
 
 # Klamp't Manual
 1. Tutorial 1
