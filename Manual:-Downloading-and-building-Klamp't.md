@@ -1,5 +1,3 @@
-# Klamp't Manual: Downloading and building Klamp't
-
 Klamp't is publicly available via the git repository at [https://github.com/krishauser/Klampt/](https://github.com/krishauser/Klampt/). The command
 ```sh
 git clone https://github.com/krishauser/Klampt
