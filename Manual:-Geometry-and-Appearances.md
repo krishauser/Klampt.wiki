@@ -1,5 +1,3 @@
-# Klamp't Manual: Geometry and Appearance
-
 Klamp't uses a variety of geometry types to define geometric primitives, triangulated meshes, and point clouds.  Each geometry may also be associated with an [Appearance](#appearance).
 
 ## Geometries and collision geometries
