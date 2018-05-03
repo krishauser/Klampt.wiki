@@ -1,5 +1,3 @@
-# Klamp't [![Build Status](https://travis-ci.org/krishauser/Klampt.svg?branch=master)](https://travis-ci.org/arocchi/Klampt)
-
 ![Klamp't image](images/klampt-image.jpg)
 
 
