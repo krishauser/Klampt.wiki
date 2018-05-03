@@ -1,6 +1,3 @@
-
-# Klamp't Manual: System Integration
-
 Klamp't supports a number of mechanisms for connecting controllers and simulated robots with external modules. An external controller can be connected to a Klamp't simulated robot, or a Klamp't controller can be connected to a physical robot.
 
 ## Connecting an external controller to a Klamp't simulated robot
