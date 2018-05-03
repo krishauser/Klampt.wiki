@@ -1,5 +1,3 @@
-# Klamp't Manual: Control
-
 Controllers provide the &quot;glue&quot; between the physical robot's actuators, sensors, and planners. They are very similar to planners in that they generate controls for the robot, but the main difference is that a controller is expected to work online and synchronously within a fixed, small time budget. As a result, they can only perform relatively light computations.
 
 ## Controllers
