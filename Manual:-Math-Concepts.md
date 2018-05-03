@@ -1,5 +1,3 @@
-# Math concepts
-
 Klamp't assumes basic familiarity with 3D geometry and linear algebra concepts. It heavily uses structures that representing vectors, matrices, 3D points, 3D rotations, and 3D transformations. These routines are heavily tested and fast.
 
 The main mathematical objects used in Klampt are as follows:
