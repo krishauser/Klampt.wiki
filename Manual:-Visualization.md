@@ -1,5 +1,3 @@
-# Klamp't Manual: Visualization
-
 ## C++ API
 
 TODO:
