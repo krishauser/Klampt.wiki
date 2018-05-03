@@ -1,4 +1,4 @@
-![Klamp't image](../blob/master/Documentation/images/klampt-image.jpg)
+![Klamp't image](http://github.com/krishauser/klampt/blob/master/Documentation/images/klampt-image.jpg)
 
 
 
