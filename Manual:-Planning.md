@@ -1,5 +1,3 @@
-# Klamp't Manual: Planning
-
 Motion planning is the problem of connecting two configurations with a feasible kinematic path or dynamic trajectory under certain constraints. The output may also be required to satisfy some optimality criteria.  Klamp't has the ability to plan:
 
 - Collision-free kinematic paths in free space,
