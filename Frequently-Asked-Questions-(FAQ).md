@@ -1,5 +1,3 @@
-# Frequently Asked Questions (FAQ)
-  
 ## Should I learn the Python bindings or C++?
 
 This is mostly a matter of preference. Python tends to be cleaner, easier to use, and faster for prototyping. However, the Python bindings provide a subset of the C++ functionality.
