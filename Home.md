@@ -1,4 +1,4 @@
-![Klamp't image](images/klampt-image.jpg)
+![Klamp't image](https://github.com/krishauser/klampt/blob/master/Documentation/images/klampt-image.jpg)
 
 
 
@@ -40,6 +40,7 @@ More information can be found on the Klamp't website (http://klampt.org)
 
 ## Installation
 
+<<<<<<< HEAD
 Quick start (Python API only):
 - `pip install klampt`
 
