@@ -38,78 +38,62 @@ More information can be found on the Klamp't website (http://klampt.org)
     
 (Please let us know if you are able to compile on other platforms in order to help us support them in the future.)
 
-## Comparison to related packages
-
-- **ROS (Robot Operating System)** is a middleware system designed for distributed control of physical robots, and Klamp't is designed to be interoperable with it. Various ROS software packages can replicate many of the functions of Klamp't when used together (Gazebo, KDE, Rviz, MoveIt!), but this approach is difficult since these tools are not as tightly integrated as they are in Klamp't. ROS has limited support for legged robots, and is poorly suited for prototyping high-rate feedback control systems. ROS is heavy-weight, has a steep learning curve especially for non-CS students, and is also not completely cross-platform (only Ubuntu is fully supported).
-- **OpenRAVE (Robotics and Animation Virtual Environment)** is similar to Klamp't and was developed concurrently by a similar group at CMU. OpenRAVE has more sophisticated manipulation planning functionality. Does not support planning for legged robots, but simulation is possible with some effort. Simulation models are often conflated with planning models whereas in Klamp't they are fully decoupled. OpenRAVE is no longer actively supported.
-- **Gazebo, Webots, V-REP, etc** are robot simulation packages built off of the same class of rigid body simulations as Klamp't. They have more sophisticated sensor simulation capabilities, cleaner APIs, and nicer visualizations but are typically built for mobile robots and have limited functionality for modeling, planning, and optimization. Klamp't also has improved mesh-mesh collision handling that makes collision handling much more stable.
-
-
-
 ## Installation
 
-An installation tutorial is available for
-- [Linux](../tree/master/Documentation/Tutorials/Install-Linux.md)
-- [Windows](../tree/master/Documentation/Tutorials/Install-Windows.md)
-- [Mac OSX](../tree/master/Documentation/Tutorials/Install-Mac.md).
+Quick start (Python API only):
+- `pip install klampt`
 
-You can also use Docker [as described here](../tree/master/Documentation/Install-Docker.md).
+To run a visualization:
+- `pip install PyOpenGL`
+- `pip install PyQt5`
+- `git clone http://github.com/krishauser/Klampt-examples` (this is needed to run example programs)
+- `cd Klampt-examples/Python/demos`
+- `python gl_vis.py`
+
+Installation instructions are also available for
+- [Linux](Tutorials/Install-Linux.md)
+- [Windows](Tutorials/Install-Windows.md)
+- [Mac OSX](Tutorials/Install-Mac.md)
+- [Jupyter notebook](Jupyter/README.md)
+- [Docker](Tutorials/Install-Docker.md)
 
 
 ## Documentation
 
-A more detailed manual of the library's components is available here:
-- [Installation](../tree/master/Documentation/Manual-Installation.md)
-- [Organization](../tree/master/Documentation/Manual-Organization.md)
-- [Running apps](../tree/master/Documentation/Manual-Apps.md)
-- [Math](../tree/master/Documentation/Manual-Math.md) 
-- [Kinematic modeling](../tree/master/Documentation/Manual-Modeling.md)
-- [Inverse kinematics](../tree/master/Documentation/Manual-IK.md)
-- [Geometry and appearance](../tree/master/Documentation/Manual-Geometry.md)
-- [Paths and trajectories](../tree/master/Documentation/Manual-Paths.md)
-- [Motion planning](../tree/master/Documentation/Manual-Planning.md)
-- [Simulation](../tree/master/Documentation/Manual-Simulation.md)
-- [Dynamics and contact mechanics](../tree/master/Documentation/Manual-Dynamics.md)
-- [Visualization](../tree/master/Documentation/Manual-Visualization.md)
-- [Control and sensing](../tree/master/Documentation/Manual-Control.md)
-- [System integration](../tree/master/Documentation/Manual-Systems.md)
-- [I/O](../tree/master/Documentation/Manual-IO.md)
-- [File types](../tree/master/Documentation/Manual-FileTypes.md)
-- [Resource management](../tree/master/Documentation/Manual-Resources.md) (incomplete)
+[Python Manual and API Documentation](http://pythondocs.klampt.org/)
+
+[C++ Manual](Cpp/docs/Manual.md)
 
 API documentation is available here
-- [Klamp't API](http://klampt.org/klampt_docs)
-- [Klamp't Python bindings API](http://klampt.org/pyklampt_docs)
-- [KrisLibrary API](http://klampt.org/krislibrary_docs)
-
-Other documentation includes:
-- [FAQ](../tree/master/Documentation/FAQ.md)
-- [Programming notes](../tree/master/Documentation/Programming-Notes.md)
-- [Notes about reading Python documentation](../tree/master/Documentation/Reading-Python-Docs.md), which can be a little confusing for some classes due to the Python binding generator (SWIG).
-
-
-## Tutorials 
-
-Tutorials are available in the [Tutorials folder](../tree/master/Documentation/Tutorials), with a more complete list on the [Klamp't website](http://klampt.org#tutorials).  (Stay tuned... we are in the process of updating the HTML tutorials to Markdown so they can be browsed more easily on Github.)
-
-- Install Klampt ([Linux](../tree/master/Documentation/Tutorials/Install-Linux.md), [Windows](../tree/master/Documentation/Tutorials/Install-Windows.md), [Mac](../tree/master/Documentation/Tutorials/Install-Mac.md))
-- Edit a world file
-- Dynamically create a world using code (Python)
-- Generate a path/trajectory from keyframes (Apps, Python)
-- Animate a video of a path/trajectory (Apps, Python)
-- Simulate the execution of a keyframe path (Apps, Python)
-- Implement a custom controller for a simulated robot (C++, Python)
-- Implement a custom controller for a real robot (C++, Python)
-- Process clicks on the robot or world (C++, Python)
-- Run a motion planner (C++, Python)
-- Add a custom feasibility test to a motion planner (C++, Python)
-- Set up a simulated camera sensor and save frames to disk (Apps, Python)
-- Display ROS point cloud messages (Python)
+- [Klamp't C++ API](http://cppdocs.klampt.org)
+- [KrisLibrary C++ API](http://motion.pratt.duke.edu//krislibrary_docs)
 
 
 ## Version history
 
-**0.7 Latest version** (3/24/2017)
+**0.8.1 Latest version** (1/3/2018)
+-   Cleaned up documentation, separating C++ and Python docs.  Sphinx is now used for Python docs.
+-   Added klampt_path utility to Python API.
+-   Added Python API bindings for higher order dynamics functions that were already in the C++
+    library (Cartesian accelerations, Hessians, derivatives of mass matrices).
+-   Added rootfind Python C++ extension back.
+
+**0.8.0 ** (12/17/2018)
+-   Cleaner file structure, with C++ files in the Cpp directory.
+-   Improved build system for Python, allowing easy installation via pip install python.
+-   Integration with Jupyter Notebook 
+-   Added Python utility programs (klampt_browse, klampt_sim, klampt_thumbnail).
+-   Improvements support Python visualization on Mac.
+-   Upgraded to PyQt5.  PyQt4 is still supported for now.
+-   Geometry conversions exposed in Python via the convert function.
+-   Improved usage of some graphics card resources for streaming point clouds.
+-   Support for LOG4CXX logging.
+-   Removed dependencies on Boost and upgraded to C++11.
+-   Removed dependencies on GLUT and GLUI.  (Some examples still need to be upgraded to Qt.)
+-   Cleaned up some cruft in KrisLibrary.
+
+
+**0.7** (3/24/2017)
 
 - Improved simulation stability, including adaptive time stepping and instability detection/recovery.
 - The proprietary `.tri` geometry file format has been replaced with the Object File Format (OFF) for better compatibility with 3D modeling packages.
@@ -153,8 +137,37 @@ Tutorials are available in the [Tutorials folder](../tree/master/Documentation/T
 
 **0.5. Initial release** (11/17/2013)
 
-## Development branches
-- logging_devel: Where the next release will go.  Adding Log4cxx support for better control over logging, moving C++ code to Cpp subfolder, more Python planning and optimization features.
+
+
+## Who uses Klamp't?
+
+(This is not an exhaustive list; if you are using Klampt and would like to be listed, let us know!)
+
+* [Intelligent Motion Laboratory (IML)](http://motion.pratt.duke.edu), on the Baxter, [TRINA](http://motion.pratt.duke.edu/nursing), [RoboSimian](http://motion.pratt.duke.edu/locomotion), and UR5 robots.
+
+* Multiple IML open-source projects, including:
+
+  * [Global Redundancy Resolution](https://github.com/krishauser/GlobalRedundancyResolution)
+  * [Semi-Infinite Optimization](https://github.com/krishauser/SemiInfiniteOptimization)
+  * [Inverse Kinematics Database (IKDB)](https://github.com/krishauser/ikdb)
+  * [Robotic Systems Open Textbook](https://github.com/krishauser/RoboticSystemsBook)
+
+* Duke courses (ECE 383, ECE 489)
+
+* [SimGrasp](https://web.stanford.edu/~shiquan/SimGrasp/sim-grasp-manual/about.html) at Stanford University
+
+* Research labs at Brown, RPI, Columbia, and IIT Pisa
+
+* [IROS 2016 Manipulation Challenge, Simulation Track](https://github.com/krishauser/IROS2016ManipulationChallenge)
+
+
+## Comparison to related packages
+
+- **ROS (Robot Operating System)** is a middleware system designed for distributed control of physical robots, and Klamp't is designed to be interoperable with it. Various ROS software packages can replicate many of the functions of Klamp't when used together (Gazebo, KDE, Rviz, MoveIt!), but this approach is difficult since these tools are not as tightly integrated as they are in Klamp't. ROS has limited support for legged robots, and is poorly suited for prototyping high-rate feedback control systems. ROS is heavy-weight, has a steep learning curve especially for non-CS students, and is also not completely cross-platform (only Ubuntu is fully supported).
+- **OpenRAVE (Robotics and Animation Virtual Environment)** is similar to Klamp't and was developed concurrently by a similar group at CMU. OpenRAVE has more sophisticated manipulation planning functionality. Does not support planning for legged robots, but simulation is possible with some effort. Simulation models are often conflated with planning models whereas in Klamp't they are fully decoupled. OpenRAVE is no longer actively supported.
+- **Gazebo, Webots, V-REP, etc** are robot simulation packages built off of the same class of rigid body simulations as Klamp't. They have more sophisticated sensor simulation capabilities, cleaner APIs, and nicer visualizations but are typically built for mobile robots and have limited functionality for modeling, planning, and optimization. Klamp't also has improved mesh-mesh collision handling that makes collision handling much more stable.
+
+
 
 ## Contributors
 
